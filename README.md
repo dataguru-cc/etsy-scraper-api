@@ -69,73 +69,110 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "listing_id": "1234567890",
-  "title": "string",
-  "url": "https://example.com/...",
-  "location": "string",
-  "description": "string",
+  "listing_id": "4480876782",
+  "title": "Personalized Gift for Him Leather Duffle Bag & Toiletry Bag and Luggage Tag Set",
+  "url": "https://www.etsy.com/listing/4480876782/personalized-gift-for-him-leather-duffle",
+  "description": "Personalized Gift for Him Leather Duffle Bag & Toiletry Bag and Luggage Tag Combo Set\n\nBest Gift Set for Graduation, Groomsmen, Fathers day, Mothers Day, Birthday, Anniversary, Valentines Day, Wedding, Christmas\n\nDuffle Bag Size: 21 x 11 x 11 inches\n\nToiletry Bag Size: 9.5 x 4.5 x 4.5 inches\n\nLuggage Tag\n\nPersonalization:We can engrave initials, names and logo\nYou can chose one of the our…",
   "price": {
-    "current_price": 0.0,
-    "min_price": 0.0,
-    "max_price": 0.0,
-    "original_price": 0.0,
-    "discount_percent": 0,
+    "current_price": 140,
+    "min_price": 140,
+    "max_price": 160,
+    "original_price": 350,
+    "discount_percent": 60,
     "currency": "USD"
   },
-  "availability": "string",
-  "quantity_available": 0.0,
-  "rating": 0.0,
-  "review_count": 0.0,
-  "category": "string",
+  "availability": "in_stock",
+  "quantity_available": 1804,
+  "rating": 4.5,
+  "review_count": 43,
+  "category": "Bags & Purses < Luggage & Travel < Duffel Bags",
   "breadcrumbs": [
-    "string"
+    "Bags & Purses",
+    "Luggage & Travel",
+    "Duffel Bags"
   ],
   "materials": [
-    "string"
+    "Leather",
+    "Cowhide",
+    "Brass"
   ],
   "images": [
-    "string"
+    "https://i.etsystatic.com/32655831/r/il/edc0ca/7911819871/il_fullxfull.7911819871_p66v.jpg",
+    "https://i.etsystatic.com/32655831/r/il/a9132e/7863857748/il_fullxfull.7863857748_6966.jpg",
+    "https://i.etsystatic.com/32655831/r/il/a01779/7863856628/il_fullxfull.7863856628_e9yc.jpg",
+    "https://i.etsystatic.com/32655831/r/il/7e9a81/8826001668/il_fullxfull.8826001668_k54l.jpg",
+    "https://i.etsystatic.com/32655831/r/il/c719a2/7863856632/il_fullxfull.7863856632_cil6.jpg"
   ],
   "variations": [
     {
-      "name": "string",
+      "name": "Primary color",
       "options": [
         {
-          "value": "string",
+          "value": "Black",
+          "sold_out": true
+        },
+        {
+          "value": "Dark Brown",
+          "sold_out": true
+        }
+      ]
+    },
+    {
+      "name": "Personalization",
+      "options": [
+        {
+          "value": "No Personalization ($140.00)",
+          "sold_out": false
+        },
+        {
+          "value": "Add Personalization ($160.00)",
           "sold_out": false
         }
       ]
     }
   ],
   "shipping": {
-    "cost": 0.0,
+    "cost": 0,
     "currency": "USD",
-    "ships_from": "string",
-    "ships_to": "string",
-    "handling_days_min": 0.0,
-    "handling_days_max": 0.0,
-    "transit_days_min": 0.0,
-    "transit_days_max": 0.0
+    "ships_from": "US",
+    "ships_to": "US",
+    "handling_days_min": null,
+    "handling_days_max": null,
+    "transit_days_min": null,
+    "transit_days_max": null
   },
   "shop": {
-    "name": "string",
-    "shop_id": "1234567890",
-    "url": "https://example.com/...",
-    "logo": "string",
-    "rating": 0.0,
-    "review_count": 0,
-    "sales": 0,
+    "name": "IlgarLeather",
+    "shop_id": "32655831",
+    "url": "https://www.etsy.com/shop/IlgarLeather",
+    "logo": "https://i.etsystatic.com/32655831/r/isla/0bb0ba/57259428/isla_500x500.57259428_35sqlh32.jpg",
+    "rating": 4.7,
+    "review_count": 5700,
+    "sales": 20300,
     "star_seller": false
   },
-  "listed_on": "string",
+  "listed_on": "Dec 14, 2026",
   "reviews": [
     {
-      "rating": 0.0,
-      "date": "2026-01-01T12:00:00Z",
-      "author": "string",
-      "text": "string"
+      "rating": 5,
+      "date": "2026-12-15",
+      "author": "Jeremy Fare",
+      "text": "Very nice quality, arrived quickly"
+    },
+    {
+      "rating": 5,
+      "date": "2026-12-12",
+      "author": "Raineisha Warren",
+      "text": "Arrived super fast and great quality"
+    },
+    {
+      "rating": 5,
+      "date": "2026-12-12",
+      "author": "Deborah S Boone",
+      "text": "I highly recommend this store and this product. The owners are courteous, the quality of the item is high, and the delivery time was unexpectedly short. I bought this item, personalized, for my grandson for Christmas. I know that he is going to love it."
     }
   ],
+  "location": "US",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -180,31 +217,75 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "location": "string",
-  "returned_results": 0,
+  "query": "leather duffle bag",
+  "location": "US",
+  "returned_results": 12,
   "results": [
     {
-      "listing_id": "1234567890",
-      "title": "string",
-      "url": "https://example.com/...",
+      "listing_id": "4480876782",
+      "title": "Personalized Gift for Him Leather Duffle Bag & Toiletry Bag and Luggage Tag Set",
+      "url": "https://www.etsy.com/listing/4480876782/personalized-gift-for-him-leather-duffle",
       "price": {
-        "current_price": 0.0,
-        "original_price": 0.0,
-        "discount_percent": 0,
+        "current_price": 140,
+        "original_price": 350,
+        "discount_percent": 60,
         "currency": "USD",
-        "currency_symbol": "string"
+        "currency_symbol": "$"
       },
-      "shop_rating": 0.0,
-      "shop_review_count": 0,
-      "shop_name": "string",
-      "shop_id": "1234567890",
-      "image": "string",
+      "shop_rating": 4.7,
+      "shop_review_count": 5700,
+      "shop_name": "IlgarLeather",
+      "shop_id": "32655831",
+      "image": "https://i.etsystatic.com/32655831/r/il/edc0ca/7911819871/il_255x319.7911819871_p66v.jpg",
       "badges": [
-        "string"
+        "Popular now"
       ],
-      "free_shipping": false,
-      "sponsored": false
+      "free_shipping": true,
+      "sponsored": true
+    },
+    {
+      "listing_id": "841622531",
+      "title": "Personalized Mens Travel Bag, Full Grain Leather Duffel Bag, Monogrammed Duffle Bag, Weekend Luggage Bag,Unique Christmas Gifts,Carry-on Bag",
+      "url": "https://www.etsy.com/listing/841622531/personalized-mens-travel-bag-full-grain",
+      "price": {
+        "current_price": 158.9,
+        "original_price": 317.8,
+        "discount_percent": 50,
+        "currency": "USD",
+        "currency_symbol": "$"
+      },
+      "shop_rating": 4.8,
+      "shop_review_count": 2100,
+      "shop_name": "EchoLeatherShop",
+      "shop_id": "18172200",
+      "image": "https://i.etsystatic.com/18172200/r/il/277704/2421917398/il_255x319.2421917398_dlhq.jpg",
+      "badges": [
+        "Bestseller"
+      ],
+      "free_shipping": true,
+      "sponsored": true
+    },
+    {
+      "listing_id": "1059332803",
+      "title": "Leather Duffle Bag, Large Travel Bag, Mens Leather Weekend Bag, Personalized Outdoor Bag, Holdall Bag, Groomsmen Gift Bag",
+      "url": "https://www.etsy.com/listing/1059332803/leather-duffle-bag-large-travel-bag-mens",
+      "price": {
+        "current_price": 80,
+        "original_price": 200,
+        "discount_percent": 60,
+        "currency": "USD",
+        "currency_symbol": "$"
+      },
+      "shop_rating": 4.8,
+      "shop_review_count": 18500,
+      "shop_name": "CKRLeather",
+      "shop_id": "19785539",
+      "image": "https://i.etsystatic.com/19785539/r/il/75dc4b/3214461818/il_255x319.3214461818_c2jk.jpg",
+      "badges": [
+        "Etsy’s Pick"
+      ],
+      "free_shipping": true,
+      "sponsored": true
     }
   ],
   "_metadata": {
