@@ -2,7 +2,7 @@
 
 Runs DataGuru's Etsy APIs and prints the JSON they return:
   - Etsy Product Details: $0.0032 per successful request ($3.20 per 1,000)
-  - Etsy Product Search: $0.0032 per successful request ($3.20 per 1,000)
+  - Etsy Product Search: $0.015 per request ($15.00 per 1,000)
 
 Setup:
     pip install -r requirements.txt
