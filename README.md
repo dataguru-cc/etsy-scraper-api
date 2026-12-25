@@ -2,14 +2,14 @@
 
 Scrape Etsy with a JSON API. This repo has working Python examples for DataGuru's Etsy scraper APIs: Etsy Product Details and Etsy Product Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0032 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0031 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Etsy APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Etsy Product Details](#etsy-product-details) | Get listing details from an Etsy product URL, including price and discount, stock, variations, ratings and reviews, shipping, materials, images, description and shop information. | $0.0032 | [https://dataguru.cc/apis/etsy-product-details/](https://dataguru.cc/apis/etsy-product-details/) |
-| [Etsy Product Search](#etsy-product-search) | Search Etsy by keyword and get matching listings with titles, prices and discounts, shop names and ratings, badges, free-shipping flags and images. | $0.015 | [https://dataguru.cc/apis/etsy-product-search/](https://dataguru.cc/apis/etsy-product-search/) |
+| [Etsy Product Details](#etsy-product-details) | Get listing details from an Etsy product URL, including price and discount, stock, variations, ratings and reviews, shipping, materials, images, description and shop information. | $0.0031 | [https://dataguru.cc/apis/etsy-product-details/](https://dataguru.cc/apis/etsy-product-details/) |
+| [Etsy Product Search](#etsy-product-search) | Search Etsy by keyword and get matching listings with titles, prices and discounts, shop names and ratings, badges, free-shipping flags and images. | $0.0031 | [https://dataguru.cc/apis/etsy-product-search/](https://dataguru.cc/apis/etsy-product-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get listing details from an Etsy product URL, including price and discount, stock, variations, ratings and reviews, shipping, materials, images, description and shop information.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/etsy/products/details`
-- Price: $0.0032 per successful request ($3.20 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/etsy-product-details/
 - Documentation: https://dataguru.cc/documentation/etsy-product-details/
@@ -191,7 +191,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search Etsy by keyword and get matching listings with titles, prices and discounts, shop names and ratings, badges, free-shipping flags and images.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/etsy/products/search`
-- Price: $0.015 per request ($15.00 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/etsy-product-search/
 - Documentation: https://dataguru.cc/documentation/etsy-product-search/
