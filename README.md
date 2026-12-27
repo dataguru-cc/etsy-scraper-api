@@ -45,7 +45,7 @@ Get listing details from an Etsy product URL, including price and discount, stoc
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/etsy/products/details`
 - Price: $0.0031 per successful request ($3.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/etsy-product-details/
 - Documentation: https://dataguru.cc/documentation/etsy-product-details/
 
@@ -192,7 +192,7 @@ Search Etsy by keyword and get matching listings with titles, prices and discoun
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/etsy/products/search`
 - Price: $0.0031 per successful request ($3.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/etsy-product-search/
 - Documentation: https://dataguru.cc/documentation/etsy-product-search/
 
